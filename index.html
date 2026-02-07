@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW - السيارات الفاخرة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- شريط التنقل العلوي -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <!-- الشعار -->
+                <div class="nav-logo">
+                    <div class="bmw-logo">
+                        <div class="bmw-circle">
+                            <div class="bmw-inner">
+                                <span class="bmw-text">BMW</span>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="brand-name">BMW</span>
+                </div>
+                
+                <!-- القائمة -->
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#cars" class="nav-link">السيارات</a></li>
+                    <li><a href="#gallery" class="nav-link">المعرض</a></li>
+                    <li><a href="#manufacturing" class="nav-link">التصنيع</a></li>
+                    <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+                
+                <!-- زر القائمة المتنقلة -->
+                <button class="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- زر العودة للأعلى -->
+    <button id="scrollToTop" class="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero-section" id="home">
+        <div class="hero-video-container">
+            <!-- يمكنك إضافة فيديو هنا -->
+            <div class="video-placeholder">
+                <div class="video-overlay"></div>
+                <video class="hero-video" autoplay muted loop playsinline>
+                <source src="imegs/overlaybmw.mp4" type="video/mp4">
+                المتصفح لا يدعم تشغيل الفيديو
+            </video>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="main-title">BMW</h1>
+                <p class="hero-subtitle">القيادة المثالية تبدأ هنا</p>
+                <a href="#cars" class="hero-cta">
+                    <span>اكتشف السيارات</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- تأثير التموج -->
+        <div class="wave-effect"></div>
+    </section>
+
+    <!-- قسم السيارات -->
+    <section class="cars-section" id="cars">
+        <div class="container">
+            <h2 class="section-title">سيارات BMW الفاخرة</h2>
+            <p class="section-subtitle">اكتشف مجموعة سياراتنا الحصرية</p>
+            
+            <div class="cars-grid">
+                <!-- 6 سيارات -->
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="BMW M8">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW M8</h3>
+                        <p>قوة 600 حصان</p>
+                        <span class="car-price">$130,000</span>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1455&q=80" alt="BMW i8">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW i8</h3>
+                        <p>هجين بقوة 369 حصان</p>
+                        <span class="car-price">$147,500</span>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="BMW X7">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW X7</h3>
+                        <p>SUV فاخر</p>
+                        <span class="car-price">$75,000</span>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1364&q=80" alt="BMW Z4">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW Z4</h3>
+                        <p>رودستر كلاسيكي</p>
+                        <span class="car-price">$65,000</span>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://i.pinimg.com/1200x/e7/a9/c2/e7a9c285d81637ff8314926e9dabd793.jpg" alt="BMW M5">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW M5</h3>
+                        <p>أداء فائق</p>
+                        <span class="car-price">$105,000</span>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://i.pinimg.com/736x/76/4d/8b/764d8b2989d7f403ad7604ee7eb09bb8.jpg" alt="BMW 7 Series">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW الفئة السابعة</h3>
+                        <p>رفاهية قصوى</p>
+                        <span class="car-price">$87,000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم معرض الصور -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">معرض BMW</h2>
+            <p class="section-subtitle">صور حصرية لسيارات BMW</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="image-container">
+                        <img src="https://i.pinimg.com/736x/e9/69/3a/e9693a6e26a3cbc48af02971317008c7.jpg" alt="BMW Interior">
+                        <div class="image-overlay">
+                            <span class="image-title">داخلية فاخرة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-container">
+                        <img src="https://i.pinimg.com/736x/29/51/87/29518735ee53c070ed88af145e6bdadb.jpg" alt="BMW Engine">
+                        <div class="image-overlay">
+                            <span class="image-title">محرك قوي</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-container">
+                        <img src="https://i.pinimg.com/1200x/31/10/43/311043ac94f897a1171c7e42d96b182e.jpg" alt="BMW at Night">
+                        <div class="image-overlay">
+                            <span class="image-title">إضاءة ليلية</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-container">
+                        <img src="https://i.pinimg.com/736x/12/49/a6/1249a61ea239e4a657c70098e0824806.jpg" alt="BMW Driving">
+                        <div class="image-overlay">
+                            <span class="image-title">تجربة قيادة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التصنيع -->
+    <section class="manufacturing-section" id="manufacturing">
+        <div class="container">
+            <h2 class="section-title">مكان التصنيع</h2>
+            <p class="section-subtitle">ألمانيا - موطن BMW</p>
+            
+            <div class="manufacturing-content">
+                <div class="manufacturing-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>مصنع دينغلوفينج</h3>
+                        <p>أكبر مصنع لشركة BMW يقع في دينغلوفينج، ألمانيا</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>تقنية متطورة</h3>
+                        <p>أحدث التقنيات في تصنيع السيارات الفاخرة</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>خبرة عمالية</h3>
+                        <p>فريق من المهندسين والفنيين ذوي الخبرة</p>
+                    </div>
+                </div>
+                
+                <div class="manufacturing-map">
+                    <div class="map-container">
+                        <div class="map-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="BMW Factory">
+                            <div class="map-overlay">
+                                <span>ألمانيا</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="footer-bmw-logo">
+                        <div class="footer-bmw-circle">
+                            <span>BMW</span>
+                        </div>
+                    </div>
+                    <div class="footer-brand">
+                        <h3>BMW</h3>
+                        <p>السيارات الفاخرة منذ 1916</p>
+                    </div>
+                </div>
+                
+                <!-- أزرار التواصل في الزوايا -->
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/h.dfe_/" target="_blank" class="social-btn instagram-btn">
+                        <i class="fab fa-instagram"></i>
+                        <span>انستجرام</span>
+                    </a>
+                    <a href="https://github.com/HoDiFe" target="_blank" class="social-btn github-btn">
+                        <i class="fab fa-github"></i>
+                        <span>جيت هاب</span>
+                    </a>
+                </div>
+                
+                <div class="footer-copy">
+                    &copy; <span id="currentYear"></span> BMW. جميع الحقوق محفوظة
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر اختياري لتشغيل/إيقاف الموسيقى -->
+<button id="toggleMusic">تشغيل / إيقاف الموسيقى</button>
+
+<script>
+    // إنشاء عنصر الصوت
+    const bgMusic = new Audio('imegs/music.mp3');
+    bgMusic.loop = true;        // لتكرار الأغنية
+    bgMusic.volume = 0.5;       // مستوى الصوت
+    bgMusic.muted = true;       // يبدأ صامت
+
+    // تشغيل بعد أول نقرة في الصفحة
+    document.addEventListener('click', () => {
+        bgMusic.muted = false;
+        bgMusic.play();
+    }, { once: true });
+
+    // زر اختياري لتشغيل/إيقاف الموسيقى
+    const toggleBtn = document.getElementById('toggleMusic');
+    toggleBtn.addEventListener('click', () => {
+        if(bgMusic.paused){
+            bgMusic.play();
+        } else {
+            bgMusic.pause();
+        }
+    });
+</script>
+    <script src="script.js"></script>
+</body>
+</html>
